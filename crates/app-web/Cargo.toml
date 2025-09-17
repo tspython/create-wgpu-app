@@ -3,4 +3,19 @@ name = "app-web"
 version = "0.1.0"
 edition = "2024"
 
+
+[lib]
+crate-type = ["cdylib"]
+
 [dependencies]
+anyhow = "1"
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+web-sys = { version = "0.3", features = ["Window", "Document", "Element"] }
+winit = { version = "0.30", features = ["rwh_05"] }
+wgpu = "26.0.1"
+core = { path = "../core" }
+
+console_error_panic_hook = "0.1"
+log = "0.4"
+console_log = "1"
